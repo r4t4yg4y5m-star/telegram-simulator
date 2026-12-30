@@ -1,26 +1,148 @@
-/* TELEGRAM SIMULATOR — iOS */
-
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  background: #ffffff;
-  color: #000000;
-  font-family: -apple-system, BlinkMacSystemFont,
-    "Helvetica Neue", sans-serif;
-}
-
-button {
-  font: inherit;
-  border: none;
-  background: none;
-  cursor: pointer;
+  background: #fff;
+  color: #000;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 #app {
+  min-height: 100dvh;
+  background: white;
+  padding-top: env(safe-area-inset-top);
+}
+
+.topbar {
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+}
+
+.topbar h1 {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.topbar button {
+  color: #248bdf;
+  font-size: 17px;
+}
+
+.search {
+  margin: 5px 16px 14px;
+  height: 36px;
+  border-radius: 10px;
+  background: #efeff4;
+  color: #8e8e93;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  font-size: 16px;
+}
+
+.archive {
+  height: 53px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 20px;
+  font-size: 16px;
+}
+
+.archive-count {
+  margin-left: auto;
+  color: #8e8e93;
+}
+
+.chats {
+  padding-bottom: 90px;
+}
+
+.chat {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  gap: 12px;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+
+.blue { background: #3988d9; }
+.purple { background: #9b75c8; }
+.green { background: #65ae7a; }
+.orange { background: #e6a05a; }
+
+.chat-info {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-bottom: 0.5px solid #e5e5e5;
+}
+
+.chat-heading {
+  display: flex;
+  justify-content: space-between;
+  font-size: 16px;
+}
+
+.chat-heading span,
+.chat-preview {
+  color: #8e8e93;
+  font-size: 13px;
+}
+
+.chat-preview {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
   width: 100%;
-  min-height: 100vh;
-  background: #ffffff;
+  height: calc(60px + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+  background: rgba(249,249,249,.97);
+  border-top: 0.5px solid #d5d5d5;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.bottom-nav button {
+  color: #8e8e93;
+  font-size: 23px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.bottom-nav .active {
+  color: #248bdf;
+}
+
+.bottom-nav small {
+  font-size: 10px;
 }
