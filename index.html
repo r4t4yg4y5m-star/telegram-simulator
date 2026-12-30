@@ -1,1 +1,100 @@
- 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0,
+    maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#ffffff">
+  <title>Telegram</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="app">
+
+    <header class="topbar">
+      <button class="edit-btn">Изм.</button>
+      <h1>Чаты</h1>
+      <button class="add-btn">＋</button>
+    </header>
+
+    <div class="search">
+      <span>⌕</span>
+      <span>Поиск</span>
+    </div>
+
+    <div class="archive">
+      <span>▣</span>
+      Архив
+      <span class="archive-count">2</span>
+    </div>
+
+    <main class="chats">
+
+      <div class="chat">
+        <div class="avatar blue">А</div>
+        <div class="chat-info">
+          <div class="chat-heading">
+            <b>Александр</b>
+            <span>14:32</span>
+          </div>
+          <div class="chat-preview">
+            Привет! Как дела?
+          </div>
+        </div>
+      </div>
+
+      <div class="chat">
+        <div class="avatar purple">М</div>
+        <div class="chat-info">
+          <div class="chat-heading">
+            <b>Михаил</b>
+            <span>13:48</span>
+          </div>
+          <div class="chat-preview">
+            Давай сегодня встретимся
+          </div>
+        </div>
+      </div>
+
+      <div class="chat">
+        <div class="avatar green">С</div>
+        <div class="chat-info">
+          <div class="chat-heading">
+            <b>Саша</b>
+            <span>Вчера</span>
+          </div>
+          <div class="chat-preview">
+            Спасибо!
+          </div>
+        </div>
+      </div>
+
+      <div class="chat">
+        <div class="avatar orange">Г</div>
+        <div class="chat-info">
+          <div class="chat-heading">
+            <b>Группа друзей</b>
+            <span>Вчера</span>
+          </div>
+          <div class="chat-preview">
+            Кто сегодня свободен?
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="active">☷<small>Контакты</small></button>
+      <button>☎<small>Звонки</small></button>
+      <button>♙<small>Контакты</small></button>
+      <button>⚙<small>Настройки</small></button>
+    </nav>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
