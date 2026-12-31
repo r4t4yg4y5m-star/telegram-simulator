@@ -2,99 +2,258 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-    content="width=device-width, initial-scale=1.0,
-    maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#ffffff">
   <title>Telegram</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div id="app">
+<div id="app">
 
-    <header class="topbar">
-      <button class="edit-btn">Изм.</button>
-      <h1>Чаты</h1>
-      <button class="add-btn">＋</button>
-    </header>
+  <header class="topbar">
+    <button class="edit-btn" id="editBtn">Изм.</button>
 
-    <div class="search">
-      <span>⌕</span>
-      <span>Поиск</span>
+    <div class="top-title">
+      <span class="title-lock">♙</span>
+      <span>Чаты</span>
     </div>
 
-    <div class="archive">
-      <span>▣</span>
-      Архив
+    <div class="top-actions">
+      <button class="round-btn" id="addBtn">⊕</button>
+      <button class="compose-btn" id="composeBtn">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10"/>
+          <path d="m15 4 5 5M10 14l9-9 2 2-9 9-4 1z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="search-wrap">
+    <div class="search-box">
+      <svg viewBox="0 0 24 24">
+        <circle cx="10.8" cy="10.8" r="7.2"/>
+        <path d="m16 16 5 5"/>
+      </svg>
+      <input id="searchInput" type="search" placeholder="Поиск">
+      <button id="clearSearch" class="clear-search">×</button>
+    </div>
+  </div>
+
+  <main class="chat-list" id="chatList">
+
+    <div class="archive-row">
+      <div class="archive-icon">▤</div>
+      <b>Архив</b>
       <span class="archive-count">2</span>
     </div>
 
-    <main class="chats">
-
-      <div class="chat">
-        <div class="avatar blue">А</div>
-        <div class="chat-info">
-          <div class="chat-heading">
-            <b>Александр</b>
-            <span>14:32</span>
-          </div>
-          <div class="chat-preview">
-            Привет! Как дела?
-          </div>
+    <div class="chat-row" data-name="Покупка Продажа NFT">
+      <div class="avatar avatar-1">🐻</div>
+      <div class="chat-content">
+        <div class="chat-line">
+          <b>Покупка Продажа NFT 🐘</b>
+          <span class="chat-time">16:05</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-message">))</span>
+          <span class="mute">◖</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-preview">СКУПАЕТ NFT ПОДАРКИ, ТАКЖЕ ЗВЁ...</span>
+          <span class="unread">16,1K</span>
         </div>
       </div>
+    </div>
 
-      <div class="chat">
-        <div class="avatar purple">М</div>
-        <div class="chat-info">
-          <div class="chat-heading">
-            <b>Михаил</b>
-            <span>13:48</span>
-          </div>
-          <div class="chat-preview">
-            Давай сегодня встретимся
-          </div>
+    <div class="chat-row" data-name="Покупка Продажа NFT">
+      <div class="avatar avatar-2">🎁</div>
+      <div class="chat-content">
+        <div class="chat-line">
+          <b>Покупка Продажа NFT</b>
+          <span class="chat-time">16:05</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-message">PR GRAM</span>
+          <span class="mute">◖</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-preview">yoshkinnxd | 80+ реп, чтобы писать...</span>
+          <span class="unread">1,8K</span>
         </div>
       </div>
+    </div>
 
-      <div class="chat">
-        <div class="avatar green">С</div>
-        <div class="chat-info">
-          <div class="chat-heading">
-            <b>Саша</b>
-            <span>Вчера</span>
-          </div>
-          <div class="chat-preview">
-            Спасибо!
-          </div>
+    <div class="chat-row" data-name="NK УСЛУГИ ЧАТ">
+      <div class="avatar avatar-3">N</div>
+      <div class="chat-content">
+        <div class="chat-line">
+          <b>NK | УСЛУГИ ЧАТ</b>
+          <span class="chat-time">16:05</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-message">Ferny</span>
+          <span class="mute">◖</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-preview">🚀 NFT-сканер нового поколения...</span>
+          <span class="unread">3,5K</span>
         </div>
       </div>
+    </div>
 
-      <div class="chat">
-        <div class="avatar orange">Г</div>
-        <div class="chat-info">
-          <div class="chat-heading">
-            <b>Группа друзей</b>
-            <span>Вчера</span>
-          </div>
-          <div class="chat-preview">
-            Кто сегодня свободен?
-          </div>
+    <div class="chat-row" data-name="канал мiседа Chat">
+      <div class="avatar avatar-4">🐱</div>
+      <div class="chat-content">
+        <div class="chat-line">
+          <b>канал мiседа Chat</b>
+          <span class="chat-time">16:05</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-message">missed giveaway</span>
+          <span class="mute">◖</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-preview">🧸 Перебито! Новый лидер: @...</span>
+          <span class="unread">5,9K</span>
         </div>
       </div>
+    </div>
 
-    </main>
+    <div class="chat-row" data-name="Покупка Продажа Подарков">
+      <div class="avatar avatar-5">💜</div>
+      <div class="chat-content">
+        <div class="chat-line">
+          <b>Покупка Продажа Подарков</b>
+          <span class="chat-time">16:05</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-message">+</span>
+          <span class="mute">◖</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-preview">t.me/nft/XmasStocking-57356...</span>
+          <span class="unread">13,2K</span>
+        </div>
+      </div>
+    </div>
 
-    <nav class="bottom-nav">
-      <button class="active">☷<small>Контакты</small></button>
-      <button>☎<small>Звонки</small></button>
-      <button>♙<small>Контакты</small></button>
-      <button>⚙<small>Настройки</small></button>
-    </nav>
+    <div class="chat-row" data-name="Покупка Продажа NFT">
+      <div class="avatar avatar-6">🐺</div>
+      <div class="chat-content">
+        <div class="chat-line">
+          <b>Покупка / Продажа NFT 📘</b>
+          <span class="chat-time">16:05</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-message">Rx Ravin</span>
+          <span class="mute">◖</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-preview">💲 Выгодно выкуплю твой NFT...</span>
+          <span class="unread">31,9K</span>
+        </div>
+      </div>
+    </div>
 
-  </div>
+    <div class="chat-row" data-name="sun чат">
+      <div class="avatar avatar-7">☁️</div>
+      <div class="chat-content">
+        <div class="chat-line">
+          <b>sun чат</b>
+          <span class="chat-time">16:05</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-message">вартикс</span>
+          <span class="mute">◖</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-preview">ок</span>
+          <span class="unread">8,9K</span>
+        </div>
+      </div>
+    </div>
 
-  <script src="app.js"></script>
+    <div class="chat-row" data-name="БИРЖА ЧАТ">
+      <div class="avatar avatar-8">🌌</div>
+      <div class="chat-content">
+        <div class="chat-line">
+          <b>БИРЖА ЧАТ | КУПЛЮ ПРОДАМ...</b>
+          <span class="chat-time">16:05</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-message">PR GRAM</span>
+          <span class="mute">◖</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-preview">Meysam Montazeri, чтобы писать...</span>
+          <span class="unread">12,5K</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="chat-row" data-name="Покупка Продажа NFT">
+      <div class="avatar avatar-9">🐥</div>
+      <div class="chat-content">
+        <div class="chat-line">
+          <b>Покупка Продажа - NFT 🐤</b>
+          <span class="chat-time">16:05</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-message">Krakaze Birzha | Market</span>
+          <span class="mute">◖</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-preview">↗ Куплю 4.5 тон по 70 @...</span>
+          <span class="unread">2,5K</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="chat-row" data-name="Chat канал пикчера">
+      <div class="avatar avatar-10">🐺</div>
+      <div class="chat-content">
+        <div class="chat-line">
+          <b>Chat канал пикчера</b>
+          <span class="chat-time">16:05</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-message">HoriSu</span>
+          <span class="mute">◖</span>
+        </div>
+        <div class="chat-line">
+          <span class="chat-preview">За день до того как сделал меня...</span>
+          <span class="unread">14,3K</span>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-item" data-tab="calls">
+      <span class="nav-icon">☎</span>
+      <span>Звонки</span>
+    </button>
+    <button class="nav-item" data-tab="news">
+      <span class="nav-icon">▤</span>
+      <span>Новости</span>
+    </button>
+    <button class="nav-item active" data-tab="chats">
+      <span class="nav-icon">☁</span>
+      <span>Чаты</span>
+      <i class="nav-badge">8,1K</i>
+    </button>
+    <button class="nav-item" data-tab="settings">
+      <span class="nav-icon settings-icon">K</span>
+      <span>Настройки</span>
+      <i class="nav-badge small-badge">17</i>
+    </button>
+  </nav>
+
+</div>
+
+<script src="app.js"></script>
 </body>
 </html>
