@@ -1,5 +1,4 @@
- 
-const searchInput = document.getElementById("searchInput");
+ const searchInput = document.getElementById("searchInput");
 const clearSearch = document.getElementById("clearSearch");
 const chatRows = document.querySelectorAll(".chat-row");
 
